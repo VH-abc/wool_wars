@@ -1,9 +1,10 @@
 # Display particles at location 3
 
-# Store coordinates in storage
+# Store coordinates and dimension in storage
 execute store result storage wool_wars:temp x int 1 run scoreboard players get #multi ww_loc_x_3
 execute store result storage wool_wars:temp y int 1 run scoreboard players get #multi ww_loc_y_3
 execute store result storage wool_wars:temp z int 1 run scoreboard players get #multi ww_loc_z_3
+execute store result storage wool_wars:temp dimension int 1 run scoreboard players get #multi ww_loc_dimension_3
 
 # Display particles based on current wool color at location 3
 execute if score #multi ww_current_wool_3 matches 0 run function wool_wars:particles/show_neutral with storage wool_wars:temp

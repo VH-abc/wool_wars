@@ -5,6 +5,7 @@
 execute store result storage wool_wars:temp x int 1 run scoreboard players get #location ww_check_x
 execute store result storage wool_wars:temp y int 1 run scoreboard players get #location ww_check_y
 execute store result storage wool_wars:temp z int 1 run scoreboard players get #location ww_check_z
+execute store result storage wool_wars:temp dimension int 1 run scoreboard players get #dimension ww_dimension
 
 # Display particles based on current wool color
 execute if score #current ww_current_wool matches 0 run function wool_wars:particles/show_neutral with storage wool_wars:temp

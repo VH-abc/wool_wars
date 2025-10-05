@@ -9,6 +9,9 @@ execute store result score #location ww_check_x run data get entity @n[tag=ww_po
 execute store result score #location ww_check_y run data get entity @n[tag=ww_pos_getter] Pos[1]
 execute store result score #location ww_check_z run data get entity @n[tag=ww_pos_getter] Pos[2]
 
+# Get the dimension from the marker
+execute store result score #dimension ww_dimension run data get entity @n[tag=ww_pos_getter] Dimension
+
 # Remove the temporary marker
 kill @e[tag=ww_pos_getter]
 

@@ -20,6 +20,9 @@ execute store result score #temp_x ww_temp run data get entity @n[tag=ww_pos_get
 execute store result score #temp_y ww_temp run data get entity @n[tag=ww_pos_getter] Pos[1]
 execute store result score #temp_z ww_temp run data get entity @n[tag=ww_pos_getter] Pos[2]
 
+# Get the dimension from the marker
+execute store result score #temp_dim ww_temp run data get entity @n[tag=ww_pos_getter] Dimension
+
 # Remove the temporary marker
 kill @e[tag=ww_pos_getter]
 
@@ -30,22 +33,27 @@ scoreboard players add #temp_y ww_temp 1
 execute if score #multi ww_loc_setup_count matches 0 run scoreboard players operation #multi ww_loc_x_0 = #temp_x ww_temp
 execute if score #multi ww_loc_setup_count matches 0 run scoreboard players operation #multi ww_loc_y_0 = #temp_y ww_temp
 execute if score #multi ww_loc_setup_count matches 0 run scoreboard players operation #multi ww_loc_z_0 = #temp_z ww_temp
+execute if score #multi ww_loc_setup_count matches 0 run scoreboard players operation #multi ww_loc_dimension_0 = #temp_dim ww_temp
 
 execute if score #multi ww_loc_setup_count matches 1 run scoreboard players operation #multi ww_loc_x_1 = #temp_x ww_temp
 execute if score #multi ww_loc_setup_count matches 1 run scoreboard players operation #multi ww_loc_y_1 = #temp_y ww_temp
 execute if score #multi ww_loc_setup_count matches 1 run scoreboard players operation #multi ww_loc_z_1 = #temp_z ww_temp
+execute if score #multi ww_loc_setup_count matches 1 run scoreboard players operation #multi ww_loc_dimension_1 = #temp_dim ww_temp
 
 execute if score #multi ww_loc_setup_count matches 2 run scoreboard players operation #multi ww_loc_x_2 = #temp_x ww_temp
 execute if score #multi ww_loc_setup_count matches 2 run scoreboard players operation #multi ww_loc_y_2 = #temp_y ww_temp
 execute if score #multi ww_loc_setup_count matches 2 run scoreboard players operation #multi ww_loc_z_2 = #temp_z ww_temp
+execute if score #multi ww_loc_setup_count matches 2 run scoreboard players operation #multi ww_loc_dimension_2 = #temp_dim ww_temp
 
 execute if score #multi ww_loc_setup_count matches 3 run scoreboard players operation #multi ww_loc_x_3 = #temp_x ww_temp
 execute if score #multi ww_loc_setup_count matches 3 run scoreboard players operation #multi ww_loc_y_3 = #temp_y ww_temp
 execute if score #multi ww_loc_setup_count matches 3 run scoreboard players operation #multi ww_loc_z_3 = #temp_z ww_temp
+execute if score #multi ww_loc_setup_count matches 3 run scoreboard players operation #multi ww_loc_dimension_3 = #temp_dim ww_temp
 
 execute if score #multi ww_loc_setup_count matches 4 run scoreboard players operation #multi ww_loc_x_4 = #temp_x ww_temp
 execute if score #multi ww_loc_setup_count matches 4 run scoreboard players operation #multi ww_loc_y_4 = #temp_y ww_temp
 execute if score #multi ww_loc_setup_count matches 4 run scoreboard players operation #multi ww_loc_z_4 = #temp_z ww_temp
+execute if score #multi ww_loc_setup_count matches 4 run scoreboard players operation #multi ww_loc_dimension_4 = #temp_dim ww_temp
 
 # Create a glowing marker at the location (one block above bedrock)
 execute positioned ~ ~1 ~ run summon minecraft:marker ~ ~ ~ {Tags:["ww_location_marker"],Glowing:1b,team:"ww_white"}

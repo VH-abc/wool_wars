@@ -69,6 +69,14 @@ scoreboard objectives add ww_loc_x_4 dummy "Location 4 X"
 scoreboard objectives add ww_loc_y_4 dummy "Location 4 Y"
 scoreboard objectives add ww_loc_z_4 dummy "Location 4 Z"
 
+# Create scoreboards for dimension tracking
+scoreboard objectives add ww_dimension dummy "Dimension"
+scoreboard objectives add ww_loc_dimension_0 dummy "Location 0 Dimension"
+scoreboard objectives add ww_loc_dimension_1 dummy "Location 1 Dimension"
+scoreboard objectives add ww_loc_dimension_2 dummy "Location 2 Dimension"
+scoreboard objectives add ww_loc_dimension_3 dummy "Location 3 Dimension"
+scoreboard objectives add ww_loc_dimension_4 dummy "Location 4 Dimension"
+
 # Create scoreboards for multi-location wool tracking (0-4)
 scoreboard objectives add ww_current_wool_0 dummy "Current Wool 0"
 scoreboard objectives add ww_previous_wool_0 dummy "Previous Wool 0"
@@ -101,6 +109,14 @@ scoreboard players set #multi ww_multi_mode 0
 scoreboard players set #multi ww_loc_count 0
 scoreboard players set #multi ww_loc_setup_count 0
 scoreboard players set #multi ww_current_loc_index 0
+
+# Initialize dimension tracking
+scoreboard players set #dimension ww_dimension 0
+scoreboard players set #multi ww_loc_dimension_0 0
+scoreboard players set #multi ww_loc_dimension_1 0
+scoreboard players set #multi ww_loc_dimension_2 0
+scoreboard players set #multi ww_loc_dimension_3 0
+scoreboard players set #multi ww_loc_dimension_4 0
 
 # Initialize multi-location wool tracking
 scoreboard players set #multi ww_current_wool_0 0

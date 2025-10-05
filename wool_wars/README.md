@@ -98,8 +98,10 @@ A datapack to support a competitive Minecraft game where teams compete to contro
 
 ## Version
 
-Version 1.3 - Compatible with Minecraft 1.21+ 
+Version 1.4 - Compatible with Minecraft 1.21+ 
+- **NEW: Full dimension support** - Control points can now be placed in the Nether, End, or any dimension
 - Added multi-location scoring mode
 - Teams can now compete across 2-5 different locations
 - Rotating scoring system with adjustable intervals
-- Persistent glowing location markers 
+- Persistent glowing location markers
+- Cross-dimension wool detection and particle effects 
